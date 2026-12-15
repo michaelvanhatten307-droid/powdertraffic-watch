@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T14:14:05Z",
+    "last_updated": "2026-12-15T11:31:42Z",
     "status": "success"
   },
   "canyons": {
     "bcc": {
-      "status": "Icy Spots",
+      "status": "Patchy Snow",
       "route_id": "SR-190"
     },
     "lcc": {
-      "status": "Icy Spots",
+      "status": "Dry",
       "route_id": "SR-210"
     }
   },
@@ -31,15 +31,6 @@
       "lng": -111.582534,
       "image": "https://www.udottraffic.utah.gov/map/Cctv/177322?isSnapshot=true",
       "link": "https://www.udottraffic.utah.gov/map/Cctv/177322",
-      "route": "BCC"
-    },
-    {
-      "id": 177501,
-      "name": "Wasatch Blvd / SR-190/SR-210 @ Big Cottonwood Canyon Rd / Fort Union Blvd / SR-190, CWH",
-      "lat": 40.61965,
-      "lng": -111.78925,
-      "image": "https://www.udottraffic.utah.gov/map/Cctv/177501?isSnapshot=true",
-      "link": "https://www.udottraffic.utah.gov/map/Cctv/177501",
       "route": "BCC"
     },
     {
@@ -142,15 +133,6 @@
       "route": "LCC"
     },
     {
-      "id": 178182,
-      "name": "North Little Cottonwood Rd / Little Cottonwood Canyon Rd / SR-210 @ Little Cottonwood Rd / SR-209, SL",
-      "lat": 40.57186,
-      "lng": -111.77614,
-      "image": "https://www.udottraffic.utah.gov/map/Cctv/178182?isSnapshot=true",
-      "link": "https://www.udottraffic.utah.gov/map/Cctv/178182",
-      "route": "LCC"
-    },
-    {
       "id": 178233,
       "name": "Wasatch Blvd / 3650 E / SR-210 @ 7800 S / Bengal Blvd / Honeywood Cove Dr, CWH",
       "lat": 40.60957,
@@ -250,15 +232,6 @@
       "route": "LCC"
     },
     {
-      "id": 179761,
-      "name": "I-215 E NB @ 6200 S / SR-190 / MP 6.34, HDY",
-      "lat": 40.63746,
-      "lng": -111.80779,
-      "image": "https://www.udottraffic.utah.gov/map/Cctv/179761?isSnapshot=true",
-      "link": "https://www.udottraffic.utah.gov/map/Cctv/179761",
-      "route": "BCC"
-    },
-    {
       "id": 179857,
       "name": "Little Cottonwood Rd / SR-210 @ Upper Vault / MP 5.96, SL",
       "lat": 40.57141,
@@ -275,6 +248,33 @@
       "image": "https://www.udottraffic.utah.gov/map/Cctv/179858?isSnapshot=true",
       "link": "https://www.udottraffic.utah.gov/map/Cctv/179858",
       "route": "LCC"
+    },
+    {
+      "id": 180203,
+      "name": "I-215 E NB @ 6200 S / SR-190 / MP 6.34, HDY",
+      "lat": 40.63746,
+      "lng": -111.80779,
+      "image": "https://www.udottraffic.utah.gov/map/Cctv/180203?isSnapshot=true",
+      "link": "https://www.udottraffic.utah.gov/map/Cctv/180203",
+      "route": "BCC"
+    },
+    {
+      "id": 180376,
+      "name": "North Little Cottonwood Rd / Little Cottonwood Canyon Rd / SR-210 @ Little Cottonwood Rd / SR-209, SL",
+      "lat": 40.57186,
+      "lng": -111.77614,
+      "image": "https://www.udottraffic.utah.gov/map/Cctv/180376?isSnapshot=true",
+      "link": "https://www.udottraffic.utah.gov/map/Cctv/180376",
+      "route": "LCC"
+    },
+    {
+      "id": 180386,
+      "name": "Wasatch Blvd / SR-190/SR-210 @ Big Cottonwood Canyon Rd / Fort Union Blvd / SR-190, CWH",
+      "lat": 40.61965,
+      "lng": -111.78925,
+      "image": "https://www.udottraffic.utah.gov/map/Cctv/180386?isSnapshot=true",
+      "link": "https://www.udottraffic.utah.gov/map/Cctv/180386",
+      "route": "BCC"
     }
   ],
   "plows": []
