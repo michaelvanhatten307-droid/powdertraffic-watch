@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T11:31:42Z",
+    "last_updated": "2026-12-16T05:15:09Z",
     "status": "success"
   },
   "canyons": {
     "bcc": {
-      "status": "Patchy Snow",
+      "status": "Snow Covered",
       "route_id": "SR-190"
     },
     "lcc": {
-      "status": "Dry",
+      "status": "Snow Covered",
       "route_id": "SR-210"
     }
   },
