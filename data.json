@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T18:43:50Z",
+    "last_updated": "2026-12-31T00:09:33Z",
     "status": "success"
   },
   "canyons": {
     "bcc": {
-      "status": "Dry",
+      "status": "Wet",
       "route_id": "SR-190"
     },
     "lcc": {
-      "status": "Dry",
+      "status": "Wet",
       "route_id": "SR-210"
     }
   },
